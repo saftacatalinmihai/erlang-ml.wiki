@@ -1,9 +1,3 @@
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
-- [ ] Saturn
-- [ ] Uranus
-- [ ] Neptune
-- [ ] Comet Haley
+- [x] Feed forward with casts
+- [x] Learning (Backprop) with calls
+- [ ] Learning with only casts
